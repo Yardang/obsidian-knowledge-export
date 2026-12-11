@@ -1,0 +1,15 @@
+# macOS system files
+.DS_Store
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+
+# Editor temporary files
+*.swp
+*.tmp
+
+# Python cache files
+__pycache__/
+*.pyc
